@@ -2,7 +2,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--fog); color: var(--ink); font: 400 1.0625rem/1.6 "Onest", "Helvetica Neue", Arial, sans-serif;
-  display: grid; grid-template-columns: 264px minmax(0, 1120px); column-gap: clamp(40px, 5vw, 88px); padding-inline: clamp(20px, 3vw, 44px); }
+  display: grid; grid-template-columns: 264px minmax(0, clamp(1120px, 56vw, 1440px)); justify-content: center; column-gap: clamp(40px, 5vw, 88px); padding-inline: clamp(20px, 3vw, 44px); }
 h1, h2, h3, p, dl, dd, ol, figure { margin: 0; padding: 0; }
 h1, h2, h3 { font-weight: 500; text-wrap: balance; }
 p, dd { text-wrap: pretty; }
