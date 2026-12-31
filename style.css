@@ -66,6 +66,7 @@ footer { grid-column: 2; padding-bottom: 64px; }
 .case-shot { margin-top: 36px; }
 .shot { display: block; overflow: hidden; border-radius: 20px; }
 .shot img { width: 100%; }
+.shot video { display: block; width: 100%; height: auto; }
 figcaption { margin-top: 12px; color: var(--soft); font-size: 1rem; }
 .case { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 48px clamp(32px, 5vw, 80px); align-items: start; margin-top: 64px; }
 .case h2 { font-size: 1.75rem; letter-spacing: -0.02em; line-height: 1.2; margin: 1.6em 0 0.4em; }
