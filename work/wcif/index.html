@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How I built wcif.cc, a search engine with 3M+ records</title>
+  <meta name="description" content="Scraping, data pipeline, Typesense search and a Next.js + NestJS site, built and run by Thang Cao.">
+  <link rel="canonical" href="https://cvthang56th2.github.io/work/wcif/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://cvthang56th2.github.io/work/wcif/">
+  <meta property="og:title" content="How I built wcif.cc, a search engine with 3M+ records">
+  <meta property="og:description" content="Scraping, data pipeline, Typesense search and a Next.js + NestJS site, built and run by Thang Cao.">
+  <meta property="og:image" content="https://cvthang56th2.github.io/img/og-wcif.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../../img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..600&display=swap">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body class="case-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="side">
+    <a class="me" href="../../index.html"><img src="../../img/thang-cao.webp" width="360" height="360" alt=""><span>Thang Cao</span></a>
+    <p class="role">Full-stack developer in Nha Trang, Vietnam. I work remotely.</p>
+    <nav aria-label="Main">
+      <a href="../../index.html#work">Work</a>
+      <a href="../../index.html#services">Services</a>
+      <a href="../../index.html#experience">Experience</a>
+      <a href="../../index.html#contact">Contact</a>
+    </nav>
+    <div class="reach">
+      <a class="btn" href="mailto:cvthang56th2@gmail.com">Email me</a>
+      <a href="https://www.upwork.com/freelancers/~01ec1c78431c263b2d">Top Rated on Upwork</a>
+      <a href="../../ThangCao_CV.pdf">Download my CV (PDF)</a>
+    </div>
+  </header>
+  <main id="main">
+    <div class="case-head">
+      <div class="wrap">
+        <h1>wcif.cc, a search engine for Sims 4 custom content</h1>
+        <p class="lead">One search box over 3M+ items that used to be spread across Patreon, Tumblr, CurseForge and other sites. 10K+ users.</p>
+        <p class="links"><a href="https://wcif.cc">Visit wcif.cc</a></p>
+      </div>
+    </div>
+    <div class="wrap">
+      <figure class="case-shot">
+        <picture class="shot"><source media="(max-width: 760px)" srcset="../../img/wcif-narrow.webp" width="800" height="943"><img src="../../img/wcif-search.webp" width="1800" height="1074" alt="wcif.cc search results for “kitchen”, with filters by source, style and free or paid items"></picture>
+        <figcaption>A search for “kitchen” in December 2026: 7,071 results.</figcaption>
+      </figure>
+
+      <div class="case">
+        <div class="prose">
+          <h2>The problem</h2>
+          <p>Sims 4 players download furniture, clothes and hair made by other players. Creators post them wherever they like, so finding one item meant checking many sites by hand. “WCIF” is what players ask each other: where can I find this?</p>
+
+          <h2>What I built</h2>
+          <p>An item goes through four steps before anyone can search for it.</p>
+          <ol class="steps">
+            <li><div><h3>Collect</h3><p>Scrapers bring in items from Patreon, Tumblr, CurseForge, The Sims Resource and other sites.</p></div></li>
+            <li><div><h3>Clean</h3><p>Each site describes its items differently. The pipeline turns them all into one format, so they can be filtered by source, style, date, and free or paid.</p></div></li>
+            <li><div><h3>Sync</h3><p>Clean records go into Typesense, a search engine built for fast lookups, and stay in step as the sources change.</p></div></li>
+            <li><div><h3>Search</h3><p>A NestJS API answers each search, and the Next.js site shows results with previews and links to the original post.</p></div></li>
+          </ol>
+
+          <h2>Around the search</h2>
+          <p>The site also has accounts, favorites, a creator directory, curated lists and a community forum where players help each other find items.</p>
+
+          <h2>My part</h2>
+          <p>All of it. I designed the architecture and database, wrote the code, and handle deployment, monitoring and production problems.</p>
+        </div>
+
+        <dl class="facts">
+          <dt>Type</dt><dd>My own product</dd>
+          <dt>Running since</dt><dd>2025</dd>
+          <dt>Site and API</dt><dd>Next.js, NestJS</dd>
+          <dt>Data and search</dt><dd>Typesense</dd>
+          <dt>Size</dt><dd>3M+ records, 10K+ users</dd>
+        </dl>
+      </div>
+    </div>
+  </main>
+  <footer class="contact" id="contact">
+    <div class="wrap">
+      <h2>Have data in too many places, or a search that’s too slow?</h2>
+      <a class="mail" href="mailto:cvthang56th2@gmail.com">cvthang56th2@gmail.com</a>
+      <p class="links">
+        <a href="../rewrite-better/">Next project: Rewrite Better</a>
+        <a href="../../index.html#work">All work</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

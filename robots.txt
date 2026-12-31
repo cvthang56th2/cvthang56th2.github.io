@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cvthang56th2.github.io/sitemap.xml
